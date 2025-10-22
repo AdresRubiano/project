@@ -1,0 +1,40 @@
+import React from 'react';
+
+const Footer: React.FC = () => {
+  return (
+    <footer className="bg-zinc-800 text-white py-8 mt-auto">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row justify-between items-center">
+          <div className="mb-4 md:mb-0">
+            <p className="text-slate-400">
+              © 2025 AuthApp. All rights reserved.
+            </p>
+          </div>
+          <div className="flex space-x-6">
+            <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              Privacy Policy
+            </a>
+            <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              Terms of Service
+            </a>
+          </div>
+        </div>
+        <div className="mt-4 text-center">
+          <p className="text-slate-400 text-sm">
+            Built with ❤️ by{' '}
+            <a
+              rel="nofollow"
+              target="_blank"
+              href="https://meku.dev"
+              className="text-indigo-400 hover:text-indigo-300 transition-colors"
+            >
+              Meku.dev
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
